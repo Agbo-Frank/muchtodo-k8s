@@ -1,0 +1,26 @@
+# Git
+.git
+.gitignore
+
+# Environment files (secrets must be injected at runtime)
+.env
+.env.*
+!.env.example
+
+# Test files
+*_test.go
+handlers_test.go.cp
+
+# Documentation
+docs/
+*.md
+
+# Docker files
+Dockerfile
+.dockerignore
+docker-compose.yaml
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp

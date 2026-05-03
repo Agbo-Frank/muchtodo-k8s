@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: muchtodo
+  labels:
+    app: muchtodo-api
+data:
+  app.env: |
+    PORT=8080
+    DB_NAME=muchtodo
+    JWT_EXPIRATION_HOURS=72
+    ENABLE_CACHE=false
+    REDIS_ADDR=redis-service:6379
+    REDIS_PASSWORD=
+    LOG_LEVEL=INFO
+    LOG_FORMAT=json
